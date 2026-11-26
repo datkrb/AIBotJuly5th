@@ -2,7 +2,7 @@ Article URL:
 https://support.optisigns.com/hc/en-us/articles/49039295567891-ChromeOS-PWA-Instructions
 
 Updated At:
-2026-10-14T19:21:13Z
+2026-11-25T17:47:44Z
 
 ---
 
@@ -184,6 +184,16 @@ You can go to **Chrome menu (More)** → **Extensions** → **Manage Extensions*
 Now you can launch OptiSigns from the ChromeOS Launcher on any ChromeOS device (TV, etc.):
 
 ![ChromeOS Launcher open from the bottom-left corner, arrow on the OptiSigns app icon](https://support.optisigns.com/hc/article_attachments/50288483065875)
+
+---
+
+## Related Articles
+
+* [Set Up, Add, or Unpair a Screen](/hc/en-us/articles/360016374813?ref=related)
+* [Android TV / ChromeCast](/hc/en-us/articles/1500004699122?ref=related)
+* [Windows](/hc/en-us/articles/360034379293?ref=related)
+* [Kiosk Setup Hub](/hc/en-us/articles/44650391786131?ref=related)
+* [Enabling Lock Down Mode on Touch Screen Devices](/hc/en-us/articles/30310366838803?ref=related)
 
 ### That's all!
 

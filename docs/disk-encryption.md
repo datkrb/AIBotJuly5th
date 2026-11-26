@@ -2,7 +2,7 @@ Article URL:
 https://support.optisigns.com/hc/en-us/articles/40212027797523-Disk-Encryption
 
 Updated At:
-2026-09-10T10:46:32Z
+2026-11-25T17:17:46Z
 
 ---
 
@@ -65,6 +65,15 @@ To recover your data, connect the encrypted OptiSigns Player to another device u
 ![authentication required password input](https://support.optisigns.com/hc/article_attachments/40212027794067)
 
 By inputting this password, you’ll be able to access the data and use it however you see fit.
+
+---
+
+## Related Articles
+
+* [Data Residency and OptiSigns](/hc/en-us/articles/9169378546195?ref=related)
+* [How to Configure Multi-Factor Authentication with your OptiSigns account.](/hc/en-us/articles/18381542133779?ref=related)
+* [Setting Up Audit Logging](/hc/en-us/articles/4403332894867?ref=related)
+* [What Access Does OptiSigns Have to My Account and Devices?](/hc/en-us/articles/53216900345875?ref=related)
 
 ### That’s all!
 

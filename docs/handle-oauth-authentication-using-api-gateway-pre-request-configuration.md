@@ -2,7 +2,7 @@ Article URL:
 https://support.optisigns.com/hc/en-us/articles/39080869746067-Handle-OAuth-Authentication-using-API-Gateway-Pre-request-Configuration
 
 Updated At:
-2026-09-10T10:46:28Z
+2026-11-25T16:53:06Z
 
 ---
 
@@ -57,6 +57,15 @@ With this and the rest of the required fields filled out, you've properly config
 ![successful api request](https://support.optisigns.com/hc/article_attachments/39080869736211)
 
 If so, hit **Save**to finish your API Request.
+
+---
+
+## Related Articles
+
+* [Integrating Point-of-Sale (POS) Systems to Build Digital Menu Boards with OptiSync](/hc/en-us/articles/31860170199955?ref=related)
+* [How to Integrate API and Publish API Data via OptiSync](/hc/en-us/articles/22875592994195?ref=related)
+* [How to Set Up Dynamic Data Mapping with OptiSync](/hc/en-us/articles/29217646663187?ref=related)
+* [How to Use Toast API Data with OptiSigns](/hc/en-us/articles/31113088917907?ref=related)
 
 ### That's all!
 

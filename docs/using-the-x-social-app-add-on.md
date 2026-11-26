@@ -2,7 +2,7 @@ Article URL:
 https://support.optisigns.com/hc/en-us/articles/55709616003219-Using-the-X-Social-App-Add-On
 
 Updated At:
-2026-09-23T19:58:50Z
+2026-11-25T17:14:54Z
 
 ---
 
@@ -190,6 +190,15 @@ Your account has used this month's 1,000 post updates, or the add-on is no longe
 #### A new post isn't on screen yet.
 
 New posts are collected up to twice a day, so a post can take several hours to appear. If **Always show new posts** is off, the post also waits for you to approve it in **Moderation**.
+
+---
+
+## Related Articles
+
+* [How to Use the Social Mix App](/hc/en-us/articles/4403267825171?ref=related)
+* [How to Moderate Your Social Media Feeds](/hc/en-us/articles/4403015887763?ref=related)
+* [How far back or how many posts will be fetched for my Social Walls?](/hc/en-us/articles/360042424294?ref=related)
+* [How to Use the LinkedIn App](/hc/en-us/articles/4406180781203?ref=related)
 
 ---
 

@@ -2,7 +2,7 @@ Article URL:
 https://support.optisigns.com/hc/en-us/articles/48751096814995-How-to-Use-the-Google-Ads-Dashboard-App
 
 Updated At:
-2026-02-02T17:54:16Z
+2026-11-25T17:03:41Z
 
 ---
 
@@ -142,6 +142,15 @@ Now hit **Save**. Your Google Ads Dashboard asset will now display on screen.
 | You may need to alter the Width and Height on the Embed Code to get it to display exactly the way you want it. Be sure to push it to the intended screen first to test it - the Preview sometimes looks odd. |
 
 You can also deploy it as part of a split screen, allowing you to show other assets at the same time. See how in our [Split Screen app article.](/hc/en-us/articles/360026559573) It can also be displayed in a [Playlist](/hc/en-us/articles/28295104605843) or [Schedule](/hc/en-us/articles/360016981853).
+
+---
+
+## Related Articles
+
+* [How to Use the Google Search Console App](/hc/en-us/articles/48656950622227?ref=related)
+* [How to Use the YouTube Dashboard App](/hc/en-us/articles/48626115821459?ref=related)
+* [How to Use the Data Studio App](/hc/en-us/articles/360052088413?ref=related)
+* [How to Display Microsoft Power BI Dashboards & Reports with OptiSigns](/hc/en-us/articles/360024859713?ref=related)
 
 ### That's all!
 

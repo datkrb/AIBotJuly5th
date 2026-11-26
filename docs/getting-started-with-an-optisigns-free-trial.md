@@ -2,7 +2,7 @@ Article URL:
 https://support.optisigns.com/hc/en-us/articles/37966066335891-Getting-Started-with-an-OptiSigns-Free-Trial
 
 Updated At:
-2026-11-19T20:21:58Z
+2026-11-25T17:04:30Z
 
 ---
 
@@ -90,6 +90,16 @@ No. Your content is kept. Subscribe, or move to the Free Plan, to start using it
 #### I Chose the Wrong Currency
 
 If you haven't subscribed yet, change it on the plan step of the subscription wizard. After you've subscribed, contact our [support team](/hc/en-us/articles/35626165056787).
+
+---
+
+## Related Articles
+
+* [What Do I Get With an OptiSigns Free Plan?](/hc/en-us/articles/33940834613139?ref=related)
+* [OptiSigns - Getting Started Guide](/hc/en-us/articles/18823504383891?ref=related)
+* [What hardware and devices are supported?](/hc/en-us/articles/360021855653?ref=related)
+* [Set Up, Add, or Unpair a Screen](/hc/en-us/articles/360016374813?ref=related)
+* [Billing: Changing Plans or Screen Counts](/hc/en-us/articles/1500000493782?ref=related)
 
 ### That’s all!
 

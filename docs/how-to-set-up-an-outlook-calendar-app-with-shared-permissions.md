@@ -2,7 +2,7 @@ Article URL:
 https://support.optisigns.com/hc/en-us/articles/45619214182803-How-to-Set-Up-an-Outlook-Calendar-App-with-Shared-Permissions
 
 Updated At:
-2025-10-17T16:01:18Z
+2026-11-25T17:47:35Z
 
 ---
 
@@ -91,6 +91,15 @@ When you try and exit, you'll be asked to Save changes. Do so.
 Now the Resource's calendar will populate on this User's calendar display.
 
 From here, follow the normal instructions on [Setting Up a Microsoft Outlook Calendar with OptiSigns](/hc/en-us/articles/360036250853) to get your Calendar up and running.
+
+---
+
+## Related Articles
+
+* [How to Use Microsoft Outlook Calendar with OptiSigns](/hc/en-us/articles/360036250853?ref=related)
+* [How to approve OptiSigns as Enterprise App on Microsoft Azure (for Power BI, Calendar, etc. access)](/hc/en-us/articles/4403616315539?ref=related)
+* [How to Use the Calendar Mix app](/hc/en-us/articles/4408052949139?ref=related)
+* [How to Use iCloud Calendar with OptiSigns](/hc/en-us/articles/27356288211859?ref=related)
 
 ### That's all!
 

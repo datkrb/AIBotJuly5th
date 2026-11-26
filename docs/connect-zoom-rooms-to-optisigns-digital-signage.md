@@ -2,7 +2,7 @@ Article URL:
 https://support.optisigns.com/hc/en-us/articles/52069065128723-Connect-Zoom-Rooms-to-OptiSigns-Digital-Signage
 
 Updated At:
-2026-07-17T22:17:54Z
+2026-11-25T17:03:35Z
 
 ---
 
@@ -182,3 +182,12 @@ OptiSigns Zoom Rooms integration uses a screen license, same as any other device
 ## Related documentation
 
 For full details on the Zoom permissions (scopes) OptiSigns uses, how to add or remove the app, and what happens to your data after removal, see [OptiSigns Digital Signage App for Zoom — Adding, Using, and Removing the App](/hc/en-us/articles/52523606879251).
+
+---
+
+## Related Articles
+
+* [OptiSigns Digital Signage App for Zoom — Adding, Using, and Removing the App](/hc/en-us/articles/52523606879251?ref=related)
+* [Room Integrations: Turn Your Meeting Rooms into Digital Signage](/hc/en-us/articles/52113036672403?ref=related)
+* [Connect Cisco Webex Rooms to OptiSigns Digital Signage](/hc/en-us/articles/51343184586643?ref=related)
+* [Connect Microsoft Teams Rooms to OptiSigns Digital Signage](/hc/en-us/articles/52350277262483?ref=related)

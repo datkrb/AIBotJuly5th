@@ -2,7 +2,7 @@ Article URL:
 https://support.optisigns.com/hc/en-us/articles/56498391179667-How-to-Use-the-Eventbrite-Events-App
 
 Updated At:
-2026-11-12T23:15:33Z
+2026-11-25T17:02:45Z
 
 ---
 
@@ -154,6 +154,15 @@ The **Select Asset** window will open. Search for your Eventbrite Events app, cl
 Back in **Edit Screen**, hit **Save**. Your events will now display on your screen.
 
 Your Eventbrite Events app can also be displayed in a Playlist or Schedule, or as one zone of a [Split Screen](/hc/en-us/articles/360026559573).
+
+---
+
+## Related Articles
+
+* [How to Display Dynamic Event Schedules Using OptiSync](/hc/en-us/articles/33468569218067?ref=related)
+* [How to Use the Calendar Mix app](/hc/en-us/articles/4408052949139?ref=related)
+* [How to Use the CountDown App](/hc/en-us/articles/360041638433?ref=related)
+* [Assign content to your screens](/hc/en-us/articles/360016375153?ref=related)
 
 ### That’s all!
 

@@ -2,7 +2,7 @@ Article URL:
 https://support.optisigns.com/hc/en-us/articles/40736654972563-OptiSigns-Pro-ProMax-Player-Troubleshooting-Guide
 
 Updated At:
-2026-01-13T21:20:16Z
+2026-11-25T17:47:14Z
 
 ---
 
@@ -200,6 +200,16 @@ Our RMA process is as follows:
 * RMA request is reviewed within 3 business days.
 * New device ships within 3-5 business days to most places in the U.S.
 * Return the old device within 30 days.
+
+---
+
+## Related Articles
+
+* [OptiSigns Pro Player Advanced Features](/hc/en-us/articles/35577511423635?ref=related)
+* [ProPlayer](/hc/en-us/articles/32272215514131?ref=related)
+* [Whitelist OptiSigns IP Addresses & Ports](/hc/en-us/articles/360047275934?ref=related)
+* [Operational Schedule Troubleshooting](/hc/en-us/articles/48241081473043?ref=related)
+* [Update OptiSigns player on OptiSigns Pro Player (Gen 2) via script](/hc/en-us/articles/21449362442003?ref=related)
 
 ### That's all!
 

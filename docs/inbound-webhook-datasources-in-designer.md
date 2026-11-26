@@ -2,7 +2,7 @@ Article URL:
 https://support.optisigns.com/hc/en-us/articles/55719322614803-Inbound-Webhook-DataSources-in-Designer
 
 Updated At:
-2026-11-23T16:23:26Z
+2026-11-25T17:02:55Z
 
 ---
 

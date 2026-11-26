@@ -2,7 +2,7 @@ Article URL:
 https://support.optisigns.com/hc/en-us/articles/52113036672403-Room-Integrations-Turn-Your-Meeting-Rooms-into-Digital-Signage
 
 Updated At:
-2026-07-08T14:58:11Z
+2026-11-25T17:03:33Z
 
 ---
 

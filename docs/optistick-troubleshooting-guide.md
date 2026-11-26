@@ -2,7 +2,7 @@ Article URL:
 https://support.optisigns.com/hc/en-us/articles/40147900639891-OptiStick-Troubleshooting-Guide
 
 Updated At:
-2026-06-26T13:52:36Z
+2026-11-25T17:04:18Z
 
 ---
 

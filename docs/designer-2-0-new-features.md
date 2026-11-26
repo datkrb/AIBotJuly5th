@@ -2,7 +2,7 @@ Article URL:
 https://support.optisigns.com/hc/en-us/articles/41432385864595-Designer-2-0-New-Features
 
 Updated At:
-2026-05-12T14:17:09Z
+2026-11-25T17:20:32Z
 
 ---
 
@@ -322,6 +322,16 @@ To add a QR code:
 * **Select** Update QR Code
 
 ![Designer screenshot features purple design with orange and white letters and QR code, numbered arrows show how to add QR codes](https://support.optisigns.com/hc/article_attachments/41432408683411)
+
+---
+
+## Related Articles
+
+* [The New Designer: Complete Feature Guide](/hc/en-us/articles/57645638683411?ref=related)
+* [Customize Text](/hc/en-us/articles/42157810188179?ref=related)
+* [Animation](/hc/en-us/articles/42305104960147?ref=related)
+* [Photos, GIFs, and QR Codes in Designer](/hc/en-us/articles/42526907045651?ref=related)
+* [Shapes and Elements](/hc/en-us/articles/42307234534547?ref=related)
 
 ### **That's all!**
 

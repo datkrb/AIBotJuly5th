@@ -2,7 +2,7 @@ Article URL:
 https://support.optisigns.com/hc/en-us/articles/36911639377683-How-to-Use-OptiSigns-with-Microsoft-Teams-Rooms
 
 Updated At:
-2026-09-30T21:54:02Z
+2026-11-25T17:11:15Z
 
 ---
 
@@ -139,6 +139,16 @@ Now, hit **Save**. Your Virtual Screen window URL will now appear and can be sha
 This Virtual Room app will now be saved as an Asset on OptiSigns. By clicking on it, you will be able to access the URL anytime. You'll want to enter this into your Custom source within the Teams Rooms Pro Management portal.
 
 ![teams rooms digital signage select source](https://support.optisigns.com/hc/article_attachments/36911646830483)
+
+---
+
+## Related Articles
+
+* [Connect Microsoft Teams Rooms to OptiSigns Digital Signage](/hc/en-us/articles/52350277262483?ref=related)
+* [How to Display Microsoft Teams Chat on OptiSigns](/hc/en-us/articles/4417940565139?ref=related)
+* [How to Use the Microsoft Teams Meeting App](/hc/en-us/articles/4404053129619?ref=related)
+* [How to Use Microsoft Excel Online with OptiSigns](/hc/en-us/articles/4529298306963?ref=related)
+* [Room Integrations: Turn Your Meeting Rooms into Digital Signage](/hc/en-us/articles/52113036672403?ref=related)
 
 ---
 

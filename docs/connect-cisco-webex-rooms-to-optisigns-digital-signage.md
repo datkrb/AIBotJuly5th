@@ -2,7 +2,7 @@ Article URL:
 https://support.optisigns.com/hc/en-us/articles/51343184586643-Connect-Cisco-Webex-Rooms-to-OptiSigns-Digital-Signage
 
 Updated At:
-2026-07-01T16:55:46Z
+2026-11-25T17:03:37Z
 
 ---
 
@@ -166,3 +166,12 @@ The OptiSigns Webex Rooms integration uses a screen license just like any other 
 * Email: [support@optisigns.com](mailto:support@optisigns.com)
 * More guides: [support.optisigns.com](https://support.optisigns.com)
 * Related: [Connect Zoom Rooms to OptiSigns](/hc/en-us/articles/52069065128723) · [Connect Microsoft Teams Rooms to OptiSigns](/hc/en-us/articles/52350277262483)
+
+---
+
+## Related Articles
+
+* [Room Integrations: Turn Your Meeting Rooms into Digital Signage](/hc/en-us/articles/52113036672403?ref=related)
+* [Connect Zoom Rooms to OptiSigns Digital Signage](/hc/en-us/articles/52069065128723?ref=related)
+* [Connect Microsoft Teams Rooms to OptiSigns Digital Signage](/hc/en-us/articles/52350277262483?ref=related)
+* [Connect Google Meet Hardware to OptiSigns Digital Signage](/hc/en-us/articles/52412502456083?ref=related)

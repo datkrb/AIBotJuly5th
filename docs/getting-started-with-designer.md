@@ -2,7 +2,7 @@ Article URL:
 https://support.optisigns.com/hc/en-us/articles/42087942047379-Getting-Started-with-Designer
 
 Updated At:
-2026-09-10T10:46:39Z
+2026-11-25T17:20:27Z
 
 ---
 
@@ -451,6 +451,16 @@ To go back to the old 1.0 version of Designer, simply click the **Use Designer 1
 | --- |
 | **NOTE** |
 | Designer 1.0 is planned to be obsoleted by end-of-year 2025, and all designs created going forward will use Designer 2.0. |
+
+---
+
+## Related Articles
+
+* [Your Templates](/hc/en-us/articles/42830652820115?ref=related)
+* [Widgets in Designer](/hc/en-us/articles/42436941395475?ref=related)
+* [Animation](/hc/en-us/articles/42305104960147?ref=related)
+* [Customize Text](/hc/en-us/articles/42157810188179?ref=related)
+* [How to Set Up Dynamic Data Mapping with OptiSync](/hc/en-us/articles/29217646663187?ref=related)
 
 ### **That’s all!**
 
