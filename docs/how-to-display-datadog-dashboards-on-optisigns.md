@@ -2,7 +2,7 @@ Article URL:
 https://support.optisigns.com/hc/en-us/articles/56493703696659-How-to-Display-Datadog-Dashboards-on-OptiSigns
 
 Updated At:
-2026-11-25T17:02:49Z
+2026-12-01T04:08:56Z
 
 ---
 

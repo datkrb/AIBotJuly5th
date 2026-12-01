@@ -116,8 +116,8 @@
     "uri": "https://generativelanguage.googleapis.com/v1/files/7s5j138g3372"
   },
   "/app/docs/how-to-display-datadog-dashboards-on-optisigns.md": {
-    "hash": "db12dd4c3f2255150b68ac53ce4ea48147ac3ea9b9d112b0712a9090b657f765",
-    "uri": "https://generativelanguage.googleapis.com/v1/files/kigf9pgiw6x4"
+    "hash": "029fc6905fb929b067431527029610fdf1e8dfcaeb186354f4b8f06f29c006f5",
+    "uri": "https://generativelanguage.googleapis.com/v1/files/tbf9mdgasur0"
   },
   "/app/docs/how-to-display-grafana-dashboards-on-optisigns.md": {
     "hash": "36d6a438adb9cd4e68ac0bce97514deb9892d14ac6817ce9e1a6dbfa845651b0",
@@ -162,6 +162,10 @@
   "/app/docs/how-to-use-optisigns-with-microsoft-teams-rooms.md": {
     "hash": "dd553f770804e61e7b1039add5aa8e9f52c1a4a4dc6bd61ce5b5d25d621e3ab1",
     "uri": "https://generativelanguage.googleapis.com/v1/files/3e4tah8vihg7"
+  },
+  "/app/docs/how-to-use-the-25live-app.md": {
+    "hash": "123ba87316d58b767d5c3aebf50ef0cc71df63e31820b82ce69fb3e6dd2072ac",
+    "uri": "https://generativelanguage.googleapis.com/v1/files/gw2jd7xyq0gv"
   },
   "/app/docs/how-to-use-the-air-quality-index-app.md": {
     "hash": "36493a39f38cbbce9460c2b4cada467f5a9a39dc5109070884434733f98550ed",
@@ -238,6 +242,10 @@
   "/app/docs/optisigns-digital-signage-app-for-zoom-adding-using-and-removing-the-app.md": {
     "hash": "ae6b1c74e1fce7e3fc016914520fea6bcd1b6a09067ccdfd5bd4a1dce83a79dd",
     "uri": "https://generativelanguage.googleapis.com/v1/files/2mc5fmtulmgu"
+  },
+  "/app/docs/optisigns-meeting-viewer-for-zoom.md": {
+    "hash": "40261d091e1ab775c1a81a27499b9645162bcaf3461e763d7720f04af5256e41",
+    "uri": "https://generativelanguage.googleapis.com/v1/files/feithimvgbsc"
   },
   "/app/docs/optisigns-pro-promax-player-troubleshooting-guide.md": {
     "hash": "698546d4e1b87cfbcfa3ecead9550ace7830ad2a26d77f22c5c745a07fd63cf6",
