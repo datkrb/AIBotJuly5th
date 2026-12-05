@@ -2,7 +2,7 @@ Article URL:
 https://support.optisigns.com/hc/en-us/articles/38062664690195-Tagging-in-OptiSigns
 
 Updated At:
-2026-11-25T17:04:27Z
+2026-12-04T20:40:10Z
 
 ---
 
@@ -113,7 +113,7 @@ Screen tags can also be used by OptiSigns Remote Commands to send direct command
 | **NOTE** |
 | Remote Commands can only be used by **Pro Plus** subscribers or above. |
 
-For more information on how to send Remote Commands via tag, see our article on [**Remote Command Execution**](/hc/en-us/articles/4408658251027).
+For more information on how to send Remote Commands via tag, see our article on [**Remote Command Execution**](/hc/en-us/articles/360055486554).
 
 ---
 
