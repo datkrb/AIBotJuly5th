@@ -1,4 +1,10 @@
 {
+  "58353855836307": {
+    "title": "How to Use Trash to Restore Deleted Content",
+    "updated_at": "2026-12-07T23:06:29Z",
+    "file": "docs/how-to-use-trash-to-restore-deleted-content.md",
+    "html_url": "https://support.optisigns.com/hc/en-us/articles/58353855836307-How-to-Use-Trash-to-Restore-Deleted-Content"
+  },
   "58092679349907": {
     "title": "How to Use the 25Live App",
     "updated_at": "2026-12-03T20:25:00Z",
@@ -115,7 +121,7 @@
   },
   "54095075680275": {
     "title": "OptiDev Add-on - Free Trial and Pricing",
-    "updated_at": "2026-11-25T18:11:48Z",
+    "updated_at": "2026-12-07T21:27:07Z",
     "file": "docs/optidev-add-on-free-trial-and-pricing.md",
     "html_url": "https://support.optisigns.com/hc/en-us/articles/54095075680275-OptiDev-Add-on-Free-Trial-and-Pricing"
   },
@@ -292,11 +298,5 @@
     "updated_at": "2026-11-25T16:53:06Z",
     "file": "docs/handle-oauth-authentication-using-api-gateway-pre-request-configuration.md",
     "html_url": "https://support.optisigns.com/hc/en-us/articles/39080869746067-Handle-OAuth-Authentication-using-API-Gateway-Pre-request-Configuration"
-  },
-  "38062664690195": {
-    "title": "Tagging in OptiSigns",
-    "updated_at": "2026-12-04T20:40:10Z",
-    "file": "docs/tagging-in-optisigns.md",
-    "html_url": "https://support.optisigns.com/hc/en-us/articles/38062664690195-Tagging-in-OptiSigns"
   }
 }
