@@ -2,7 +2,7 @@ Article URL:
 https://support.optisigns.com/hc/en-us/articles/58092679349907-How-to-Use-the-25Live-App
 
 Updated At:
-2026-12-03T20:25:00Z
+2026-12-08T22:59:42Z
 
 ---
 
