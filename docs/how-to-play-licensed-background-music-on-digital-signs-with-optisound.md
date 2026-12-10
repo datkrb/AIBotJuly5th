@@ -2,7 +2,7 @@ Article URL:
 https://support.optisigns.com/hc/en-us/articles/40671590645651-How-to-Play-Licensed-Background-Music-on-Digital-Signs-with-OptiSound
 
 Updated At:
-2026-11-25T17:22:36Z
+2026-12-09T16:45:02Z
 
 ---
 
@@ -44,7 +44,7 @@ With OptiSound, you can stream curated background music legally in commercial en
 * OptiSound Add-on
   + Standard Plan: $15.00/zone/month
   + Pro Plan: $25.00/zone/month
-* An Android, OptiSigns Pro/ProMax, or Apple TV device
+* An Android, OptiSigns Pro/ProMax, or Apple TV device, or a Windows, Mac or Linux computer running OptiSigns 5.7.2 or later
 * Speaker / audio set up with bluetooth or wired connection capabilities
 * An **Owner** or **Super Admin** login, to open the **OptiSound** tab
 
