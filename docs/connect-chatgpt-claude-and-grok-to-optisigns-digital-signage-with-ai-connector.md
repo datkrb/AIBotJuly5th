@@ -2,7 +2,7 @@ Article URL:
 https://support.optisigns.com/hc/en-us/articles/56987330525587-Connect-ChatGPT-Claude-and-Grok-to-OptiSigns-Digital-Signage-with-AI-Connector
 
 Updated At:
-2026-12-08T20:02:36Z
+2026-12-11T17:41:37Z
 
 ---
 
