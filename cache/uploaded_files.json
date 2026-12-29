@@ -52,8 +52,8 @@
     "uri": "https://generativelanguage.googleapis.com/v1/files/8yvd5up5uocm"
   },
   "/app/docs/device-management-and-mass-provisioning.md": {
-    "hash": "59752689740a5607c6072104ce54d0e1ab582d0b57fb02c64360de3d594ca4a2",
-    "uri": "https://generativelanguage.googleapis.com/v1/files/nn05kjurz2v8"
+    "hash": "12e399770f61d755d34035ce10da5ee48f60fe8e355e13e654a1d998d71f0b5a",
+    "uri": "https://generativelanguage.googleapis.com/v1/files/mva84glppfce"
   },
   "/app/docs/disk-encryption.md": {
     "hash": "25832149e73e2127813ba4105488df6785e300c9e94be8cf4b5989c21edefacc",
@@ -70,6 +70,14 @@
   "/app/docs/fixing-unexpected-screen-rotation-incorrect-orientation-with-optisigns-android-stick.md": {
     "hash": "39ae4e2fb22ef18d8dd3a93ae8f296d0fd504f64801037a016e45254909dbb89",
     "uri": "https://generativelanguage.googleapis.com/v1/files/pkdy4yfnmnbw"
+  },
+  "/app/docs/forgot-your-password-or-didn-t-get-the-reset-email.md": {
+    "hash": "5d3a2f72689ff96ff358159de4d8a8a92a61e5a9c7ae70abe681c773ae49d086",
+    "uri": "https://generativelanguage.googleapis.com/v1/files/h4387zxuaj5f"
+  },
+  "/app/docs/get-a-new-pairing-code-for-your-screen.md": {
+    "hash": "1c537643197c2502f17ee08cd0f1cef16f67999bf1d1989802079d409a696a1b",
+    "uri": "https://generativelanguage.googleapis.com/v1/files/po81ndfi7584"
   },
   "/app/docs/getting-started-with-an-optisigns-free-trial.md": {
     "hash": "7362559d800583fb7ddac177483d54524eff1add4bcea3e3e856c44f15114721",
@@ -116,12 +124,12 @@
     "uri": "https://generativelanguage.googleapis.com/v1/files/7s5j138g3372"
   },
   "/app/docs/how-to-display-datadog-dashboards-on-optisigns.md": {
-    "hash": "029fc6905fb929b067431527029610fdf1e8dfcaeb186354f4b8f06f29c006f5",
-    "uri": "https://generativelanguage.googleapis.com/v1/files/tbf9mdgasur0"
+    "hash": "8665782c647e9ba040f86f93033cb5c181f4642055dd985f8a9858c84896ce68",
+    "uri": "https://generativelanguage.googleapis.com/v1/files/khq24yfffa6m"
   },
   "/app/docs/how-to-display-grafana-dashboards-on-optisigns.md": {
-    "hash": "36d6a438adb9cd4e68ac0bce97514deb9892d14ac6817ce9e1a6dbfa845651b0",
-    "uri": "https://generativelanguage.googleapis.com/v1/files/6a8gaokcf8ty"
+    "hash": "45f55862afea58959329ebbcf90db0b95afbc1be91e17d25b175fd3ab1a6152d",
+    "uri": "https://generativelanguage.googleapis.com/v1/files/e12aqar9x4op"
   },
   "/app/docs/how-to-display-salesforce-dashboards-and-reports-on-optisigns.md": {
     "hash": "45591168af191be5631693af1ec9791482bf843cdccafbe3352e45663c8098d1",
@@ -235,6 +243,10 @@
     "hash": "1fc5c6a5768aadb897eeedad11937dd6a1ef46e60b727e45e8038a96838cbc40",
     "uri": "https://generativelanguage.googleapis.com/v1beta/files/uyokzb3bjb6u"
   },
+  "/app/docs/mute-a-screen-or-change-its-volume.md": {
+    "hash": "5370ff01b09b91dc3b3d3e74c20a0180cad35bea8127737795454d08887d522f",
+    "uri": "https://generativelanguage.googleapis.com/v1/files/km7uqby5ep9m"
+  },
   "/app/docs/operational-schedule-troubleshooting.md": {
     "hash": "7d0a3624d4eac8147c440b7169f7079a7618f0a74ad1dd832972030f757add78",
     "uri": "https://generativelanguage.googleapis.com/v1/files/yaurl42k59mu"
@@ -251,9 +263,13 @@
     "hash": "40261d091e1ab775c1a81a27499b9645162bcaf3461e763d7720f04af5256e41",
     "uri": "https://generativelanguage.googleapis.com/v1/files/feithimvgbsc"
   },
+  "/app/docs/optisigns-plans-and-pricing.md": {
+    "hash": "1fc4f381b247b0c37862a295e06fd5892e3a5f0fc61159b728da208eb6bca432",
+    "uri": "https://generativelanguage.googleapis.com/v1/files/dqowccqcdeo3"
+  },
   "/app/docs/optisigns-pro-promax-player-troubleshooting-guide.md": {
-    "hash": "8eb3509128b7c5bba636d4900be6a7941f83d727d68ee2e49030a3309217590d",
-    "uri": "https://generativelanguage.googleapis.com/v1/files/f3jcfylgt5te"
+    "hash": "cec68540c32789aeafc5358550ad95bd9110e44126053990b0f44abf279ca856",
+    "uri": "https://generativelanguage.googleapis.com/v1/files/y60ussgnx1au"
   },
   "/app/docs/optistick-troubleshooting-guide.md": {
     "hash": "e4efb44a3d89099a2c66b8afd0c9b251d17677cf67099ea2f145a3339ce75979",

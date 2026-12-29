@@ -1,4 +1,28 @@
 {
+  "59043718910611": {
+    "title": "Mute a Screen or Change Its Volume",
+    "updated_at": "2026-12-28T20:16:12Z",
+    "file": "docs/mute-a-screen-or-change-its-volume.md",
+    "html_url": "https://support.optisigns.com/hc/en-us/articles/59043718910611-Mute-a-Screen-or-Change-Its-Volume"
+  },
+  "59043702015891": {
+    "title": "Get a New Pairing Code for Your Screen",
+    "updated_at": "2026-12-28T20:24:28Z",
+    "file": "docs/get-a-new-pairing-code-for-your-screen.md",
+    "html_url": "https://support.optisigns.com/hc/en-us/articles/59043702015891-Get-a-New-Pairing-Code-for-Your-Screen"
+  },
+  "59043693139603": {
+    "title": "OptiSigns Plans and Pricing",
+    "updated_at": "2026-12-28T20:08:12Z",
+    "file": "docs/optisigns-plans-and-pricing.md",
+    "html_url": "https://support.optisigns.com/hc/en-us/articles/59043693139603-OptiSigns-Plans-and-Pricing"
+  },
+  "59039625496211": {
+    "title": "Forgot Your Password or Didn't Get the Reset Email",
+    "updated_at": "2026-12-28T17:10:52Z",
+    "file": "docs/forgot-your-password-or-didn-t-get-the-reset-email.md",
+    "html_url": "https://support.optisigns.com/hc/en-us/articles/59039625496211-Forgot-Your-Password-or-Didn-t-Get-the-Reset-Email"
+  },
   "58353855836307": {
     "title": "How to Use Trash to Restore Deleted Content",
     "updated_at": "2026-12-11T18:06:45Z",
@@ -55,7 +79,7 @@
   },
   "56493703696659": {
     "title": "How to Display Datadog Dashboards on OptiSigns",
-    "updated_at": "2026-12-01T04:08:56Z",
+    "updated_at": "2026-12-28T18:18:48Z",
     "file": "docs/how-to-display-datadog-dashboards-on-optisigns.md",
     "html_url": "https://support.optisigns.com/hc/en-us/articles/56493703696659-How-to-Display-Datadog-Dashboards-on-OptiSigns"
   },
@@ -103,7 +127,7 @@
   },
   "55447693635731": {
     "title": "How to Display Grafana Dashboards on OptiSigns",
-    "updated_at": "2026-11-25T17:12:48Z",
+    "updated_at": "2026-12-28T18:19:10Z",
     "file": "docs/how-to-display-grafana-dashboards-on-optisigns.md",
     "html_url": "https://support.optisigns.com/hc/en-us/articles/55447693635731-How-to-Display-Grafana-Dashboards-on-OptiSigns"
   },
@@ -133,7 +157,7 @@
   },
   "53497007807251": {
     "title": "Device Management and Mass Provisioning",
-    "updated_at": "2026-11-25T17:47:47Z",
+    "updated_at": "2026-12-28T22:04:49Z",
     "file": "docs/device-management-and-mass-provisioning.md",
     "html_url": "https://support.optisigns.com/hc/en-us/articles/53497007807251-Device-Management-and-Mass-Provisioning"
   },
@@ -259,7 +283,7 @@
   },
   "40736654972563": {
     "title": "OptiSigns Pro/ProMax Player Troubleshooting Guide",
-    "updated_at": "2026-12-04T20:40:15Z",
+    "updated_at": "2026-12-28T22:09:49Z",
     "file": "docs/optisigns-pro-promax-player-troubleshooting-guide.md",
     "html_url": "https://support.optisigns.com/hc/en-us/articles/40736654972563-OptiSigns-Pro-ProMax-Player-Troubleshooting-Guide"
   },
@@ -274,29 +298,5 @@
     "updated_at": "2026-11-25T17:17:46Z",
     "file": "docs/disk-encryption.md",
     "html_url": "https://support.optisigns.com/hc/en-us/articles/40212027797523-Disk-Encryption"
-  },
-  "40147900639891": {
-    "title": "OptiStick Troubleshooting Guide",
-    "updated_at": "2026-12-04T20:40:12Z",
-    "file": "docs/optistick-troubleshooting-guide.md",
-    "html_url": "https://support.optisigns.com/hc/en-us/articles/40147900639891-OptiStick-Troubleshooting-Guide"
-  },
-  "39488874989587": {
-    "title": "Fixing Unexpected Screen Rotation & Incorrect Orientation with OptiSigns Android Stick",
-    "updated_at": "2026-11-25T17:47:10Z",
-    "file": "docs/fixing-unexpected-screen-rotation-incorrect-orientation-with-optisigns-android-stick.md",
-    "html_url": "https://support.optisigns.com/hc/en-us/articles/39488874989587-Fixing-Unexpected-Screen-Rotation-Incorrect-Orientation-with-OptiSigns-Android-Stick"
-  },
-  "39250660729747": {
-    "title": "How to Use the Tableau App",
-    "updated_at": "2026-11-25T17:04:22Z",
-    "file": "docs/how-to-use-the-tableau-app.md",
-    "html_url": "https://support.optisigns.com/hc/en-us/articles/39250660729747-How-to-Use-the-Tableau-App"
-  },
-  "39080869746067": {
-    "title": "Handle OAuth Authentication using API Gateway Pre-request Configuration",
-    "updated_at": "2026-11-25T16:53:06Z",
-    "file": "docs/handle-oauth-authentication-using-api-gateway-pre-request-configuration.md",
-    "html_url": "https://support.optisigns.com/hc/en-us/articles/39080869746067-Handle-OAuth-Authentication-using-API-Gateway-Pre-request-Configuration"
   }
 }
