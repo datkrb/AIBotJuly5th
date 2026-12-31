@@ -47,6 +47,10 @@
     "hash": "952368d45878b7213315b69006c7e11392c73663c2a7e070831f65665d10fe28",
     "uri": "https://generativelanguage.googleapis.com/v1/files/eoiohop5v5dw"
   },
+  "/app/docs/content-approval-with-revue.md": {
+    "hash": "7a07b7a74cde3f4b2b831ae0d07f66fa5270cbd384d44830c8be25b893708093",
+    "uri": "https://generativelanguage.googleapis.com/v1/files/s3vcro2osdjm"
+  },
   "/app/docs/designer-2-0-new-features.md": {
     "hash": "13693a0424206d88dc6abfc41686fcfb7d2f123410577962e4ad29c7a82e0470",
     "uri": "https://generativelanguage.googleapis.com/v1/files/8yvd5up5uocm"

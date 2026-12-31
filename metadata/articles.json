@@ -1,4 +1,10 @@
 {
+  "59128338772755": {
+    "title": "Content Approval with Revue",
+    "updated_at": "2026-12-30T21:41:27Z",
+    "file": "docs/content-approval-with-revue.md",
+    "html_url": "https://support.optisigns.com/hc/en-us/articles/59128338772755-Content-Approval-with-Revue"
+  },
   "59043718910611": {
     "title": "Mute a Screen or Change Its Volume",
     "updated_at": "2026-12-28T20:16:12Z",
@@ -292,11 +298,5 @@
     "updated_at": "2026-12-15T16:13:56Z",
     "file": "docs/how-to-play-licensed-background-music-on-digital-signs-with-optisound.md",
     "html_url": "https://support.optisigns.com/hc/en-us/articles/40671590645651-How-to-Play-Licensed-Background-Music-on-Digital-Signs-with-OptiSound"
-  },
-  "40212027797523": {
-    "title": "Disk Encryption",
-    "updated_at": "2026-11-25T17:17:46Z",
-    "file": "docs/disk-encryption.md",
-    "html_url": "https://support.optisigns.com/hc/en-us/articles/40212027797523-Disk-Encryption"
   }
 }
